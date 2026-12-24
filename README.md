@@ -14,10 +14,10 @@ Executive, contributing to CRM, ERP and business automation projects.
 
 | Project | Commits | Repository |
 | :--- | ---: | :--- |
-| [SetuCRM ↗](https://crmsetu.setulink.in/login.php) | 96 | Private |
-| [SETU Digital Website ↗](https://setudigitalsolutions.com) | 67 | Private |
-| Coaching Management System | 32 | Private |
-| **Total** | **195** | |
+| [SetuCRM ↗](https://crmsetu.setulink.in/login.php) | 97 | Private |
+| [SETU Digital Website ↗](https://setudigitalsolutions.com) | 69 | Private |
+| Coaching Management System | 33 | Private |
+| **Total** | **199** | |
 
 <!-- SETU-STATS-END -->
 
